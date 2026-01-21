@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<!-- saved from url=(0079)https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&tid=161&extra=page%3D3 -->
+<html class=" widthauto"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="renderer" content="webkit">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>第067讲：类和对象（X） - 笔记（知识点备忘） -  学士小站 -  Powered by 学士小站</title>
+<link href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=161" rel="canonical">
+<meta name="keywords" content="第067讲：类和对象（X）">
+<meta name="description" content="1. 位运算常见的位运算包含按位与（&amp;）、按位或（|）、按位非（^），还有按位异或。前者是对两个整数进行位运算：这里 &amp; 是按位进行 “与” 运算，就是只有当相同的 ... 第067讲：类和对象（X） ,学士小站">
+<meta name="generator" content="Discuz! X3.5">
+<meta name="author" content="Discuz! Team and Comsenz UI Team">
+<meta name="copyright" content="2001-2023 Discuz! Team.">
+<meta name="MSSmartTagsPreventParsing" content="True">
+<meta http-equiv="MSThemeCompatible" content="Yes">
+<!--<base href="https://forum.xueshixiaozhan.cn/">--><base href="."><link rel="stylesheet" type="text/css" href="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/style_1_common.css"><link rel="stylesheet" type="text/css" href="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/style_1_forum_viewthread.css"><!--[if IE]><link rel="stylesheet" type="text/css" href="data/cache/style_1_iefix.css?Kb8" /><![endif]--><script type="text/javascript">var STYLEID = '1', STATICURL = 'static/', IMGDIR = 'static/image/common', VERHASH = 'Kb8', charset = 'utf-8', discuz_uid = '10', cookiepre = 'ClPe_2132_', cookiedomain = '', cookiepath = '/', showusercard = '1', attackevasive = '0', disallowfloat = 'newthread', creditnotice = '1|威望|,2|金钱|,3|贡献|', defaultstyle = '', REPORTURL = 'aHR0cHM6Ly9mb3J1bS54dWVzaGl4aWFvemhhbi5jbi9mb3J1bS5waHA/bW9kPXZpZXd0aHJlYWQmdGlkPTE2MSZleHRyYT1wYWdlJTNEMw==', SITEURL = 'https://forum.xueshixiaozhan.cn/', JSPATH = 'data/cache/', CSSPATH = 'data/cache/style_', DYNAMICURL = '';</script>
+<script src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/common.js.下载" type="text/javascript"></script>
+<meta name="application-name" content="学士小站">
+<meta name="msapplication-tooltip" content="学士小站">
+<meta name="msapplication-task" content="name=首页;action-uri=https://forum.xueshixiaozhan.cn/forum.php;icon-uri=https://forum.xueshixiaozhan.cn/static/image/common/bbs.ico">
+<link rel="archives" title="学士小站" href="https://forum.xueshixiaozhan.cn/archiver/">
+<link rel="stylesheet" id="css_widthauto" type="text/css" href="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/style_1_widthauto.css">
+<script type="text/javascript">HTMLNODE.className += ' widthauto'</script>
+<script src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/forum.js.下载" type="text/javascript"></script>
+<script type="text/javascript" id="YWPWYYWYDaYOIEHEaOXFOOuXHQJZabEJ" charset="UTF-8" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/smilies.js.下载"></script></head>
+
+<body id="nv_forum" class="pg_viewthread" onkeydown="if(event.keyCode==27) return false;">
+<div id="append_parent"><div id="fastpostsml_menu" class="sllt" style="display: none;"><div id="fastpostsmiliesdiv" style="overflow: hidden;"><div id="fastpostsmiliesdiv_tb" class="tb tb_s cl" style="width: 288px;"><ul><li class="current" id="fastpoststype_1" onclick="smilies_switch(&#39;fastpostsmiliesdiv&#39;, &#39;8&#39;, 1, 1, &#39;fastpost&#39;);if(CURRENTSTYPE) {$(&#39;fastpoststype_&#39;+CURRENTSTYPE).className=&#39;&#39;;}this.className=&#39;current&#39;;CURRENTSTYPE=1;doane(event);"><a href="javascript:;" hidefocus="true">默认</a></li><li id="fastpoststype_2" onclick="smilies_switch(&#39;fastpostsmiliesdiv&#39;, &#39;8&#39;, 2, 1, &#39;fastpost&#39;);if(CURRENTSTYPE) {$(&#39;fastpoststype_&#39;+CURRENTSTYPE).className=&#39;&#39;;}this.className=&#39;current&#39;;CURRENTSTYPE=2;doane(event);"><a href="javascript:;" hidefocus="true">酷猴</a></li><li id="fastpoststype_3" onclick="smilies_switch(&#39;fastpostsmiliesdiv&#39;, &#39;8&#39;, 3, 1, &#39;fastpost&#39;);if(CURRENTSTYPE) {$(&#39;fastpoststype_&#39;+CURRENTSTYPE).className=&#39;&#39;;}this.className=&#39;current&#39;;CURRENTSTYPE=3;doane(event);"><a href="javascript:;" hidefocus="true">呆呆男</a></li></ul></div><div id="fastpostsmiliesdiv_data"><table id="fastpostsmiliesdiv_table" cellpadding="0" cellspacing="0"><tbody><tr><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:)&#39;)" id="fastpostsmilie_1_td"><img id="smilie_1" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/smile.gif" alt=":)"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:(&#39;)" id="fastpostsmilie_2_td"><img id="smilie_2" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/sad.gif" alt=":("></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:D&#39;)" id="fastpostsmilie_3_td"><img id="smilie_3" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/biggrin.gif" alt=":D"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:\&#39;(&#39;)" id="fastpostsmilie_4_td"><img id="smilie_4" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/cry.gif" alt=":&#39;("></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:@&#39;)" id="fastpostsmilie_5_td"><img id="smilie_5" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/huffy.gif" alt=":@"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:o&#39;)" id="fastpostsmilie_6_td"><img id="smilie_6" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/shocked.gif" alt=":o"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:P&#39;)" id="fastpostsmilie_7_td"><img id="smilie_7" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/tongue.gif" alt=":P"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:$&#39;)" id="fastpostsmilie_8_td"><img id="smilie_8" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/shy.gif" alt=":$"></td></tr><tr><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;;P&#39;)" id="fastpostsmilie_9_td"><img id="smilie_9" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/titter.gif" alt=";P"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:L&#39;)" id="fastpostsmilie_10_td"><img id="smilie_10" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/sweat.gif" alt=":L"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:Q&#39;)" id="fastpostsmilie_11_td"><img id="smilie_11" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/mad.gif" alt=":Q"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:lol&#39;)" id="fastpostsmilie_12_td"><img id="smilie_12" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/lol.gif" alt=":lol"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:loveliness:&#39;)" id="fastpostsmilie_13_td"><img id="smilie_13" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/loveliness.gif" alt=":loveliness:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:funk:&#39;)" id="fastpostsmilie_14_td"><img id="smilie_14" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/funk.gif" alt=":funk:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:curse:&#39;)" id="fastpostsmilie_15_td"><img id="smilie_15" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/curse.gif" alt=":curse:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:dizzy:&#39;)" id="fastpostsmilie_16_td"><img id="smilie_16" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/dizzy.gif" alt=":dizzy:"></td></tr><tr><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:shutup:&#39;)" id="fastpostsmilie_17_td"><img id="smilie_17" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/shutup.gif" alt=":shutup:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:sleepy:&#39;)" id="fastpostsmilie_18_td"><img id="smilie_18" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/sleepy.gif" alt=":sleepy:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:hug:&#39;)" id="fastpostsmilie_19_td"><img id="smilie_19" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/hug.gif" alt=":hug:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:victory:&#39;)" id="fastpostsmilie_20_td"><img id="smilie_20" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/victory.gif" alt=":victory:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:time:&#39;)" id="fastpostsmilie_21_td"><img id="smilie_21" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/time.gif" alt=":time:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:kiss:&#39;)" id="fastpostsmilie_22_td"><img id="smilie_22" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/kiss.gif" alt=":kiss:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:handshake&#39;)" id="fastpostsmilie_23_td"><img id="smilie_23" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/handshake.gif" alt=":handshake"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastpostsmiliesdiv&#39;, this, 20)" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:call:&#39;)" id="fastpostsmilie_24_td"><img id="smilie_24" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/call.gif" alt=":call:"></td></tr></tbody></table></div><div class="sllt_p" id="fastpostsmiliesdiv_page"></div></div></div><script type="text/javascript" charset="utf-8" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/common_smilies_var.js.下载"></script></div><div id="ajaxwaitid"></div>
+<div id="toptb" class="cl">
+<div class="wp">
+<div class="z"></div>
+<div class="y">
+<a id="switchblind" href="javascript:;" onclick="toggleBlind(this)" title="开启辅助访问" class="switchblind"></a>
+<a href="javascript:;" onclick="setHomepage(&#39;https://forum.xueshixiaozhan.cn/&#39;);">设为首页</a><a href="https://forum.xueshixiaozhan.cn/" onclick="addFavorite(this.href, &#39;学士小站&#39;);return false;">收藏本站</a><a href="javascript:;" id="switchwidth" onclick="widthauto(this)" title="切换到窄版" class="switchwidth">切换到窄版</a>
+<a id="sslct" href="javascript:;" onmouseover="delayShow(this, function() {showMenu({&#39;ctrlid&#39;:&#39;sslct&#39;,&#39;pos&#39;:&#39;34!&#39;})});">切换风格</a></div>
+</div>
+</div>
+
+<ul id="myprompt_menu" class="p_pop" style="display: none;">
+<li><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;do=pm" id="pm_ntc" style="background-repeat: no-repeat; background-position: 0 50%;"><em class="prompt_news_0"></em>消息</a></li>
+<li class="ignore_noticeli"><a href="javascript:;" onclick="setcookie(&#39;ignore_notice&#39;, 1);hideMenu(&#39;myprompt_menu&#39;)" title="暂不提醒"><em class="ignore_notice"></em></a></li>
+</ul>
+<div id="sslct_menu" class="cl p_pop" style="display: none;">
+<span class="sslct_btn" onclick="extstyle(&#39;&#39;)" title="默认"><i></i></span><span class="sslct_btn" onclick="extstyle(&#39;./template/default/style/t3&#39;)" title="橙"><i style="background:#FE9500"></i></span>
+<span class="sslct_btn" onclick="extstyle(&#39;./template/default/style/t4&#39;)" title="紫"><i style="background:#9934B7"></i></span>
+<span class="sslct_btn" onclick="extstyle(&#39;./template/default/style/t2&#39;)" title="青"><i style="background:#429296"></i></span>
+<span class="sslct_btn" onclick="extstyle(&#39;./template/default/style/t5&#39;)" title="蓝"><i style="background:#0053B9"></i></span>
+<span class="sslct_btn" onclick="extstyle(&#39;./template/default/style/t1&#39;)" title="红"><i style="background:#BA350F"></i></span>
+</div>
+<ul id="myitem_menu" class="p_pop" style="display: none;">
+<li><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;do=thread&amp;view=me">帖子</a></li></ul>
+<div id="qmenu_menu" class="p_pop " style="display: none;">
+<ul class="cl nav"><li><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;do=thread&amp;view=me" style="background-image:url(https://forum.xueshixiaozhan.cn/static/image/feed/thread_b.png) !important">帖子</a></li>
+</ul>
+<div id="fjump_menu" class="btda"></div></div><div id="hd">
+<div class="wp">
+<div class="hdc cl"><h2><a href="https://forum.xueshixiaozhan.cn/forum.php" title="学士小站"><img src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/132509tu2ylkp6z66sylpo.png" alt="学士小站" border="0"></a></h2><div id="um">
+<div class="avt y"><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=10"><img src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/noavatar.svg" class="user_avatar"></a></div>
+<p>
+<strong class="vwmy"><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=10" target="_blank" title="访问我的空间">xiaoyuc</a></strong>
+<span class="pipe">|</span><a href="javascript:;" id="myitem" class="showmenu" onmouseover="showMenu({&#39;ctrlid&#39;:&#39;myitem&#39;});">我的</a>
+<span class="pipe">|</span><a href="https://forum.xueshixiaozhan.cn/home.php?mod=spacecp">设置</a>
+<span class="pipe">|</span><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;do=pm" id="pm_ntc">消息</a>
+<span class="pipe">|</span><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;do=notice" id="myprompt" class="a showmenu" onmouseover="showMenu({&#39;ctrlid&#39;:&#39;myprompt&#39;});">提醒</a><span id="myprompt_check"></span>
+<span class="pipe">|</span><a href="https://forum.xueshixiaozhan.cn/member.php?mod=logging&amp;action=logout&amp;formhash=78336b0a">退出</a>
+</p>
+<p>
+<a href="https://forum.xueshixiaozhan.cn/home.php?mod=spacecp&amp;ac=credit&amp;showcredit=1" id="extcreditmenu" onmouseover="delayShow(this, showCreditmenu);" class="showmenu">积分: 4</a>
+<span class="pipe">|</span><a href="https://forum.xueshixiaozhan.cn/home.php?mod=spacecp&amp;ac=usergroup" id="g_upmine" class="showmenu" onmouseover="delayShow(this, showUpgradeinfo)">用户组: 小甲鱼</a>
+</p>
+</div>
+</div>
+
+<div id="nv_ph" style="height: 33px;"><div id="nv" style="top: 0px; left: 14.9px; z-index: 199; border-left-width: 0px; border-right-width: 0px; height: 33px; width: 1460px; position: fixed; opacity: 0.85;">
+<a href="javascript:;" id="qmenu" onmouseover="delayShow(this, function () {showMenu({&#39;ctrlid&#39;:&#39;qmenu&#39;,&#39;pos&#39;:&#39;34!&#39;,&#39;ctrlclass&#39;:&#39;a&#39;,&#39;duration&#39;:2});showForummenu(13);})">快捷导航</a>
+<ul><li id="mn_Ned9e"><a href="https://xueshixiaozhan.cn/" hidefocus="true" target="_blank" style="font-weight: bold;">学士小站首页</a></li><li id="mn_F2"><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=2" hidefocus="true">Python</a></li><li id="mn_F15"><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=15" hidefocus="true">带你学C带你飞（C语言）</a></li></ul>
+</div></div>
+<div id="mu" class="cl">
+</div><div id="scbar" class="cl">
+<form id="scbar_form" method="post" autocomplete="off" onsubmit="searchFocus($(&#39;scbar_txt&#39;))" action="https://forum.xueshixiaozhan.cn/search.php?searchsubmit=yes" target="_blank">
+<input type="hidden" name="mod" id="scbar_mod" value="forum">
+<input type="hidden" name="formhash" value="78336b0a">
+<input type="hidden" name="srchtype" value="title">
+<input type="hidden" name="srhfid" value="13">
+<input type="hidden" name="srhlocality" value="forum::viewthread">
+<table cellspacing="0" cellpadding="0">
+<tbody><tr>
+<td class="scbar_icon_td"></td>
+<td class="scbar_txt_td"><input type="text" name="srchtxt" id="scbar_txt" value="请输入搜索内容" autocomplete="off" x-webkit-speech="" speech="" class=" xg1" placeholder="请输入搜索内容"></td>
+<td class="scbar_type_td"><a href="javascript:;" id="scbar_type" class="xg1 showmenu" onclick="showMenu(this.id)" hidefocus="true">帖子</a></td>
+<td class="scbar_btn_td"><button type="submit" name="searchsubmit" id="scbar_btn" sc="1" class="pn pnc" value="true"><strong class="xi2">搜索</strong></button></td>
+<td class="scbar_hot_td">
+<div id="scbar_hot">
+</div>
+</td>
+</tr>
+</tbody></table>
+</form>
+</div>
+<ul id="scbar_type_menu" class="p_pop" style="display: none;"><li><a href="javascript:;" rel="curforum" fid="13">本版</a></li><li><a href="javascript:;" rel="forum" class="curtype">帖子</a></li></ul>
+<script type="text/javascript">
+initSearchmenu('scbar', '');
+</script>
+</div>
+</div>
+
+
+<div id="wp" class="wp">
+<script type="text/javascript">var fid = parseInt('13'), tid = parseInt('161');</script>
+
+<script src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/forum_viewthread.js.下载" type="text/javascript"></script>
+<script type="text/javascript">zoomstatus = parseInt(1);var imagemaxwidth = '600';var aimgcount = new Array();</script>
+
+<style id="diy_style" type="text/css"></style>
+<!--[diy=diynavtop]--><div id="diynavtop" class="area"></div><!--[/diy]-->
+<div id="pt" class="bm cl">
+<div class="z">
+<a href="https://forum.xueshixiaozhan.cn/" class="nvhm" title="首页">学士小站</a><em>»</em><a href="https://forum.xueshixiaozhan.cn/forum.php">首页</a> <em>›</em> <a href="https://forum.xueshixiaozhan.cn/forum.php?gid=1">小甲鱼</a> <em>›</em> <a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=2">Python</a> <em>›</em> <a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=13&amp;page=3">笔记（知识点备忘）</a> <em>›</em> <a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=161">第067讲：类和对象（X）</a>
+</div>
+</div>
+
+<style type="text/css">
+#postmessage_165{font-size: 16px;font-family: "Hiragino Sans GB","Microsoft YaHei","Segoe UI",Tahoma,Arial,Helvetica,sans-serif;line-height: 27px;}
+#postmessage_165 p{line-height: 27px;}
+#postmessage_165 img{max-width:750px;}
+#postmessage_165 iframe{margin: 0 auto;display:block;}
+</style><style id="diy_style" type="text/css"></style>
+<div class="wp">
+<!--[diy=diy1]--><div id="diy1" class="area"></div><!--[/diy]-->
+</div>
+
+<div id="ct" class="wp cl">
+<div id="pgt" class="pgs mbm cl ">
+<div class="pgt"></div>
+<span class="y pgb" id="visitedforums" onmouseover="$(&#39;visitedforums&#39;).id = &#39;visitedforumstmp&#39;;this.id = &#39;visitedforums&#39;;showMenu({&#39;ctrlid&#39;:this.id,&#39;pos&#39;:&#39;34&#39;})"><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=13&amp;page=3">返回列表</a></span>
+<a id="newspecial" onmouseover="$(&#39;newspecial&#39;).id = &#39;newspecialtmp&#39;;this.id = &#39;newspecial&#39;;showMenu({&#39;ctrlid&#39;:this.id})" onclick="showWindow(&#39;newthread&#39;, &#39;forum.php?mod=post&amp;action=newthread&amp;fid=13&#39;)" href="javascript:;" title="发新帖" class="pgsbtn showmenu">发新帖</a><a id="post_reply" onclick="showWindow(&#39;reply&#39;, &#39;forum.php?mod=post&amp;action=reply&amp;fid=13&amp;tid=161&#39;)" href="javascript:;" title="回复" class="pgsbtn">回复</a>
+</div>
+
+
+
+<div id="postlist" class="pl bm">
+<table cellspacing="0" cellpadding="0">
+<tbody><tr>
+<td class="pls ptn pbn">
+<div class="hm ptn">
+<span class="xg1">查看:</span> <span class="xi1">3</span><span class="pipe">|</span><span class="xg1">回复:</span> <span class="xi1">0</span>
+</div>
+</td>
+<td class="plc ptm pbn vwthd">
+<div class="y">
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;action=printable&amp;tid=161" title="打印" target="_blank"><i class="fico-print fic4 fc-s vm"></i></a>
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=redirect&amp;goto=nextoldset&amp;tid=161" title="上一主题"><i class="fico-left fic4 fc-s vm"></i></a>
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=redirect&amp;goto=nextnewset&amp;tid=161" title="下一主题"><i class="fico-right fic4 fc-s vm"></i></a>
+</div>
+<h1 class="ts">
+<span id="thread_subject">第067讲：类和对象（X）</span>
+</h1>
+<span class="xg1">
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=161" onclick="return copyThreadUrl(this, &#39;学士小站&#39;)">[复制链接]</a>
+</span>
+</td>
+</tr>
+</tbody></table>
+
+
+<table cellspacing="0" cellpadding="0" class="ad">
+<tbody><tr>
+<td class="pls">
+</td>
+<td class="plc">
+</td>
+</tr>
+</tbody></table><div id="post_165"><a name="lastpost"></a><table id="pid165" class="plhin" summary="pid165" cellspacing="0" cellpadding="0">
+<tbody><tr>
+ <td class="pls" rowspan="2">
+<div id="favatar165" class="pls cl favatar" style="top: 33px;">
+<div class="pi">
+<div class="authi"><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4" target="_blank" class="xw1">站长</a>
+</div>
+</div>
+<div class="p_pop blk bui card_gender_0" id="userinfo165" style="display: none; margin-top: -11px;">
+<div class="m z">
+<div id="userinfo165_ma"></div>
+</div>
+<div class="i y">
+<div>
+<strong><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4" target="_blank" class="xi2">站长</a></strong>
+<em>当前离线</em>
+</div><dl class="cl">
+<dt>积分</dt><dd><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4&amp;do=profile" target="_blank" class="xi2">1692</a></dd>
+</dl><div class="imicn">
+<a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4&amp;do=profile" target="_blank" title="查看详细资料"><img src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/userinfo.gif" alt="查看详细资料"></a>
+</div>
+<div id="avatarfeed"><span id="threadsortswait"></span></div>
+</div>
+</div>
+<div>
+<div class="avatar" onmouseover="showauthor(this, &#39;userinfo165&#39;)"><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4" class="avtm" target="_blank"><img src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/noavatar.svg" class="user_avatar"></a></div>
+</div>
+<div class="tns xg2"><table cellspacing="0" cellpadding="0"><tbody><tr><th><p><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4&amp;do=thread&amp;type=thread&amp;view=me&amp;from=space" class="xi2">558</a></p>主题</th><th><p><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4&amp;do=thread&amp;type=reply&amp;view=me&amp;from=space" class="xi2">2</a></p>回帖</th><td><p><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4&amp;do=profile" class="xi2">1692</a></p>积分</td></tr></tbody></table></div>
+
+<p><em><a href="https://forum.xueshixiaozhan.cn/home.php?mod=spacecp&amp;ac=usergroup&amp;gid=1" target="_blank">管理员</a></em></p>
+
+
+<p><span><i class="fico-star3 fic4 fc-l" title="Rank: 9"></i><i class="fico-star3 fic4 fc-l" title="Rank: 9"></i><i class="fico-star1 fic4 fc-l" title="Rank: 9"></i></span></p>
+
+
+
+<dl class="pil cl">
+	<dt>积分</dt><dd><a href="https://forum.xueshixiaozhan.cn/home.php?mod=space&amp;uid=4&amp;do=profile" target="_blank" class="xi2">1692</a></dd>
+</dl>
+
+<dl class="pil cl"></dl><ul class="xl xl2 o cl">
+<li class="pm2"><a href="https://forum.xueshixiaozhan.cn/home.php?mod=spacecp&amp;ac=pm&amp;op=showmsg&amp;handlekey=showmsg_4&amp;touid=4&amp;pmid=0&amp;daterange=2&amp;pid=165&amp;tid=161" onclick="showWindow(&#39;sendpm&#39;, this.href);" title="发消息" class="xi2">发消息</a></li>
+</ul>
+</div>
+</td>
+<td class="plc">
+<div class="pi">
+<div id="fj" class="y">
+<label class="z">电梯直达</label>
+<input type="text" class="px p_fre z" size="2" onkeyup="$(&#39;fj_btn&#39;).href=&#39;forum.php?mod=redirect&amp;ptid=161&amp;authorid=0&amp;postno=&#39;+this.value" onkeydown="if(event.keyCode==13) {window.location=$(&#39;fj_btn&#39;).href;return false;}" title="跳转到指定楼层">
+<a href="javascript:;" id="fj_btn" class="z fico-down fc-n" title="跳转到指定楼层"></a>
+</div>
+<strong>
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=161" id="postnum165" onclick="setCopy(this.href, &#39;帖子地址复制成功&#39;);return false;">
+楼主</a>
+</strong>
+<div class="pti">
+<div class="pdbt">
+</div>
+<div class="authi">
+<img class="authicn vm" id="authicon165" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/online_admin.gif">
+<em id="authorposton165">发表于 2023-12-15 14:56:40</em>
+<span class="pipe">|</span>
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=161&amp;page=1&amp;authorid=4" rel="nofollow">只看该作者</a>
+<span class="none" title="回帖奖励"></span>
+<span class="pipe show">|</span><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=161&amp;extra=page%3D3&amp;ordertype=1" class="show">倒序浏览</a>
+<span class="pipe show">|</span><a href="javascript:;" onclick="readmode($(&#39;thread_subject&#39;).innerHTML, 165);" class="show">阅读模式</a>
+</div>
+</div>
+</div><div class="pct"><style type="text/css">.pcb{margin-right:0}</style><div class="pcb">
+ 
+<div class="t_fsz"><table cellspacing="0" cellpadding="0"><tbody><tr><td class="t_f" id="postmessage_165">
+<font face="Tahoma, &amp;quot">1. 位运算</font><font class="jammer">) u&amp; }9 x2 e, _7 W0 y- B</font><br>
+<font class="jammer">2 f+ n; J3 ?. V$ t+ ?$ }</font><br>
+<font face="Tahoma, &amp;quot">常见的位运算包含按位与（&amp;）、按位或（|）、按位非（^），还有按位异或。</font><font class="jammer">4 X0 h9 E$ T" u&amp; m</font><br>
+<br>
+<span style="display:none">, U: N% n8 R" e4 d+ s9 P2 C! Y</span><font face="Tahoma, &amp;quot">前者是对两个整数进行位运算：</font><font class="jammer">, |) ]. [8 R8 h</font><br>
+<div class="blockcode"><div id="code_Nm1"><ol><li>&gt;&gt;&gt; bin(2)<br>
+<span style="display:none">$ \, O* C; |, w( X; J</span></li><li>'0b10'<font class="jammer">&nbsp;&nbsp;^' P% L) U' ~0 d3 p$ u7 T( P</font><br>
+</li><li>&gt;&gt;&gt; bin(3)<font class="jammer">3 v$ q* h" S. L9 }* Y2 @</font><br>
+</li><li>'0b11'<font class="jammer">% A$ n# R0 _8 C- }+ t( z</font><br>
+</li><li>&gt;&gt;&gt; bin(4)<font class="jammer">/ Q( x6 n+ X' N( I&amp; n</font><br>
+</li><li>'0b100'<br>
+<span style="display:none">4 Z3 x. O; v8 |$ d+ u9 a</span></li><li>&gt;&gt;&gt; 3 &amp; 2<br>
+<span style="display:none">9 U) C4 Y# M! n+ W% \</span></li><li>2<br>
+<span style="display:none">1 n1 b1 M0 A9 \* B&nbsp;&nbsp;w4 P' N8 m</span></li><li>&gt;&gt;&gt; 3 &amp; 4<font class="jammer">3 [7 @4 v1 O0 |- H) `5 V! \</font><br>
+</li><li>0</li></ol></div><em onclick="copycode($(&#39;code_Nm1&#39;));">复制代码</em></div><br>
+<span style="display:none">/ `; o. P&amp; Q; \</span><font face="Tahoma, &amp;quot">这里 &amp; 是按位进行 “与” 运算，就是只有当相同的位的值均为 1 的情况下，那么结果才为 1。</font><font class="jammer">: I# M8 I; l% |# q' r. Q; B* t</font><br>
+<br>
+<span style="display:none">&amp; e! q9 x7 ?! Z7 Y</span><font face="Tahoma, &amp;quot">按位或也是相同的道理：</font><br>
+<span style="display:none">6 z0 |: l" x! J* u( q9 r</span><div class="blockcode"><div id="code_bJS"><ol><li>&gt;&gt;&gt; 3 | 2<font class="jammer">( h- m/ s. V, L% L) R&amp; w</font><br>
+</li><li>3<font class="jammer">/ V# a' X1 @0 `8 |/ R+ p2 }</font><br>
+</li><li>&gt;&gt;&gt; 3 | 4<font class="jammer">2 b+ q# o, x4 W; J- |&amp; z. E6 M8 h</font><br>
+</li><li>7</li></ol></div><em onclick="copycode($(&#39;code_bJS&#39;));">复制代码</em></div><font class="jammer">&amp; V% C&amp; j6 p* v' ^; ^8 o! a</font><br>
+<font face="Tahoma, &amp;quot">按位非则是将每个位进行取反，就是将 1 变成 0，0 变成 1，这样：</font><font class="jammer">&amp; E% [* {&nbsp;&nbsp;X&nbsp;&nbsp;P</font><br>
+<div class="blockcode"><div id="code_r33"><ol><li>&gt;&gt;&gt; ~2<font class="jammer">; b. x' ~! y6 F&nbsp;&nbsp;Q$ o/ R</font><br>
+</li><li>-3<font class="jammer">! e. p$ c' D6 l8 v</font><br>
+</li><li>&gt;&gt;&gt; ~3<font class="jammer">) F&amp; L7 F! b9 k</font><br>
+</li><li>-4<br>
+<span style="display:none">" \9 w&nbsp;&nbsp;f7 H+ H&nbsp;&nbsp;D5 z' y&amp; O) z</span></li><li>&gt;&gt;&gt; ~4<br>
+<span style="display:none"># A% k3 p7 |; r# r% T&nbsp;&nbsp;f</span></li><li>-5</li></ol></div><em onclick="copycode($(&#39;code_r33&#39;));">复制代码</em></div><br>
+<span style="display:none">/ t% o" d8 ~2 Q% u# h</span><font face="Tahoma, &amp;quot">2. 补码</font><font class="jammer">* Z2 ^* n9 |. ]3 P) o$ P' t&amp; {</font><br>
+<font class="jammer">1 T/ @2 i8 G* u+ p</font><br>
+<font face="Tahoma, &amp;quot">按位与和按位或运算的结果相信大家都不会感觉到意外，但是按位取反的运算结果，估计会让很多鱼油摸不着头脑……</font><br>
+<span style="display:none">&nbsp;&nbsp;j: l) `" u6 q9 L0 v( }3 ~</span><font class="jammer">* Y) ?: l% [) N7 {: |- u2 F2 {# r</font><br>
+<font face="Tahoma, &amp;quot">这个其实是涉及到补码的概念：</font><font class="jammer">' \+ x2 L1 H8 E</font><br>
+<font class="jammer">% E; B# X) O$ G&nbsp;&nbsp;t7 A</font><br>
+<img id="aimg_KDLw0" onclick="zoom(this, this.src, 0, 0, 0)" class="zoom" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/035222ay7llaggal9gega9.png.thumb.jpg" onmouseover="img_onmouseoverfunc(this)" onload="thumbImg(this)" border="0" alt="" width="599" height="374"><br>
+<span style="display:none">2 D&nbsp;&nbsp;~' r$ [* x2 l, }8 i. ?</span><font class="jammer">" e' R# S1 O6 C- t1 M&amp; [1 U- c; L</font><br>
+<font face="Tahoma, &amp;quot">感兴趣的童鞋可以看一下这篇扩展阅读 -&gt; </font><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=190&amp;highlight=%E8%A1%A5%E7%A0%81&amp;_dsign=d2ae6525" target="_blank">为什么要使用补码（顺带讲讲二进制的前世今生及转换方法）</a><font class="jammer">% H&amp; ?4 e; e4 j+ B&amp; ]* y! G- O: _</font><br>
+<font class="jammer">3 ]; t( e, S# O' k</font><br>
+<font face="Tahoma, &amp;quot">补码其实是在计算机底层对二进制数进行表示、运算和存储使用，对人类并不算太友好，所以这个概念在大多数 Python 教程中，都是不会涉及的，甚至压根儿都不会给你提到，所以感兴趣的童鞋，并且不怕掉头发的童鞋，可以看看，时间有限的童鞋呢，这个扩展阅读可以跳过，也无妨~</font><font class="jammer">, X: B3 X+ T8 K$ ~) X6 p9 f- u</font><br>
+<font class="jammer">+ z; p5 k. V8 S3 P2 k" R</font><br>
+<br>
+<span style="display:none">! B6 J8 _5 D# [1 y1 @&nbsp;&nbsp;q&amp; z</span><font face="Tahoma, &amp;quot">3. 按位异或</font><br>
+<span style="display:none">8 g: ~/ d0 \3 T9 D2 ~. X</span><font class="jammer">2 I&amp; F5 V$ V; h; I</font><br>
+<font face="Tahoma, &amp;quot">按位异或，这个比较特殊，就是当两个相同的二进制位的值，不一样的时候，那么结果对应的二进制位的值为 1：</font><font class="jammer">2 F&amp; g" p&nbsp;&nbsp;X1 t6 t</font><br>
+<div class="blockcode"><div id="code_l20"><ol><li>&gt;&gt;&gt; 3 ^ 2<br>
+<span style="display:none">$ ]$ H, q1 w, f- u9 |# f, L( H% d&amp; i</span></li><li>1<br>
+<span style="display:none">% K: j- H; J&nbsp;&nbsp;T' S* r</span></li><li>&gt;&gt;&gt; 3 ^ 4<br>
+<span style="display:none">1 y&nbsp;&nbsp;^8 d&amp; H0 W4 u- n) G</span></li><li>7</li></ol></div><em onclick="copycode($(&#39;code_l20&#39;));">复制代码</em></div><br>
+<span style="display:none">3 m, V" @) n: o6 |# o</span><font face="Tahoma, &amp;quot">4. 按位移动</font><br>
+<span style="display:none">7 G1 [; I&amp; Q) h! s8 [0 \; M</span><br>
+<span style="display:none">5 s2 ?$ w( H% C" K</span><font face="Tahoma, &amp;quot">还有一个左移（&lt;&lt;）和右移（&gt;&gt;）运算符，运算符的左侧是运算对象，运算符的右侧是指定移动的位数：</font><font class="jammer">, K/ T4 I1 ^7 g; j% }/ J5 h</font><br>
+<div class="blockcode"><div id="code_N2s"><ol><li>&gt;&gt;&gt; bin(8)<br>
+<span style="display:none">; E; g4 `# H1 f</span></li><li>'0b1000'<font class="jammer">, B% K! ]1 n' h+ l</font><br>
+</li><li>&gt;&gt;&gt; 8 &gt;&gt; 2<br>
+<span style="display:none">2 R7 N8 }/ y1 O6 G7 h</span></li><li>2<font class="jammer">0 v# o5 {3 z' D+ Z</font><br>
+</li><li>&gt;&gt;&gt; 8 &gt;&gt; 3<br>
+<span style="display:none"># H$ A% `7 O, \</span></li><li>1<br>
+<span style="display:none">) o* n6 ?" w8 c5 j1 X9 n, O</span></li><li>&gt;&gt;&gt; 8 &lt;&lt; 2<br>
+<span style="display:none">- Q/ Q3 l- C' L8 O</span></li><li>32<font class="jammer">+ q$ @8 g&nbsp;&nbsp;w' Y2 T7 {</font><br>
+</li><li>&gt;&gt;&gt; 8 &lt;&lt; 3<font class="jammer">) ?- P. W+ Y/ A( y- w</font><br>
+</li><li>64</li></ol></div><em onclick="copycode($(&#39;code_N2s&#39;));">复制代码</em></div><br>
+<span style="display:none">4 F0 ]+ F# ?% p6 L" w/ p) r</span><font face="Tahoma, &amp;quot">右移 n 位就是除以 2 的 n 次方：</font><font class="jammer">&nbsp;&nbsp;?5 f2 m3 r$ H- q) W1 L- z</font><br>
+<div class="blockcode"><div id="code_Xgh"><ol><li>&gt;&gt;&gt; 8 // pow(2, 2)<font class="jammer">5 S' P2 T&nbsp;&nbsp;e0 n3 l- R3 `</font><br>
+</li><li>2<font class="jammer">+ F" i! O; {* U3 \0 Z; g$ P5 [, D</font><br>
+</li><li>&gt;&gt;&gt; 8 // pow(2, 3)<font class="jammer">. k/ d( R( [$ G2 r</font><br>
+</li><li>1</li></ol></div><em onclick="copycode($(&#39;code_Xgh&#39;));">复制代码</em></div><br>
+<span style="display:none">9 U. P8 d8 t, f# ~% V. s, v</span><font face="Tahoma, &amp;quot">注意，一定是地板除，因为移位它是会丢失数据的，比如说十进制的数字 9，它的二进制是：</font><br>
+<span style="display:none">) ~" s! }3 R* w% @; ~</span><div class="blockcode"><div id="code_AMC"><ol><li>&gt;&gt;&gt; bin(9)<br>
+<span style="display:none">/ C+ e3 E* x" o2 m+ e</span></li><li>'0b1001'<br>
+<span style="display:none">: ]&nbsp;&nbsp;Y2 G: J$ E8 y$ ^&amp; v0 j/ `( s8 L3 t</span></li><li>&gt;&gt;&gt; 9 &gt;&gt; 2<font class="jammer">2 \( U! T# h/ `</font><br>
+</li><li>2</li></ol></div><em onclick="copycode($(&#39;code_AMC&#39;));">复制代码</em></div><br>
+<span style="display:none">6 u+ g0 _, s: f2 X1 \</span><font face="Tahoma, &amp;quot">相反，左移 n 位就是乘以 2 的 n 次方：</font><font class="jammer"># a+ P" w4 t&amp; e0 f% T8 d4 G. D</font><br>
+<div class="blockcode"><div id="code_Nfw"><ol><li>&gt;&gt;&gt; 8 * pow(2, 2)<br>
+<span style="display:none">: Y; o6 f" a: D+ D9 K0 \&nbsp;&nbsp;u$ R1 c</span></li><li>32<br>
+<span style="display:none">) i9 S" L' t&amp; W, E/ {6 u3 @# C; l</span></li><li>&gt;&gt;&gt; 8 * pow(2, 3)<font class="jammer">&nbsp;&nbsp;~&amp; a( E% ]7 ~. A) R3 f, H$ l</font><br>
+</li><li>64</li></ol></div><em onclick="copycode($(&#39;code_Nfw&#39;));">复制代码</em></div><font class="jammer">$ l&nbsp;&nbsp;z: C3 r+ B1 o% L+ g6 e</font><br>
+<font face="Tahoma, &amp;quot">另外，移位计数不能为负数，否则会引发 </font><font style="background-color:rgb(238, 238, 238)"><font face="Tahoma, &amp;quot">ValueError</font></font><font face="Tahoma, &amp;quot"> 异常：</font><font class="jammer">&amp; S3 @8 T2 e0 c7 R8 d</font><br>
+<div class="blockcode"><div id="code_cj7"><ol><li>&gt;&gt;&gt; 8 &gt;&gt; -2<br>
+<span style="display:none">+ W, V&amp; u# Z) ]6 z</span></li><li>Traceback (most recent call last):<font class="jammer">1 s) Z" p2 W, \7 \5 \2 j. [! Y</font><br>
+</li><li>&nbsp;&nbsp;File "&lt;pyshell#15&gt;", line 1, in &lt;module&gt;<font class="jammer">8 ~- f5 B; Z2 A4 B* }6 C" ]</font><br>
+</li><li>&nbsp; &nbsp; 8 &gt;&gt; -2<font class="jammer">9 w4 L0 v4 U3 F9 |8 f&nbsp;&nbsp;Z: y</font><br>
+</li><li>ValueError: negative shift count</li></ol></div><em onclick="copycode($(&#39;code_cj7&#39;));">复制代码</em></div><font class="jammer">$ Z) w! D&nbsp;&nbsp;[. k/ \6 T" S</font><br>
+<font face="Tahoma, &amp;quot">5. 优先级</font><font class="jammer">! J/ j# C! R+ y8 Y" b% m2 w</font><br>
+<font class="jammer">; }: q6 |, D. J% P</font><br>
+<img id="aimg_Rqc73" onclick="zoom(this, this.src, 0, 0, 0)" class="zoom" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/044659clvijcxp1jq95gis.png.thumb.jpg" onmouseover="img_onmouseoverfunc(this)" onload="thumbImg(this)" border="0" alt="" width="600" height="200"><br>
+<span style="display:none">5 t) }" z( J: C; w% |* j</span><br>
+<span style="display:none">' N" `; }/ V! C# }# K. z</span><font face="Tahoma, &amp;quot">在同一个表达式里面，按位或、按位异或、按位与、还有移位，它们的优先级是依次递增的，然后按位非是和正、负号处于同一个优先级行列。</font><br>
+<span style="display:none">. O9 s; X" |( Z+ e) g</span><font class="jammer">) ^; B, ?7 Z! U7 U</font><br>
+<br>
+<span style="display:none">; I&nbsp;&nbsp;L7 J' o9 ^( D9 z</span><font face="Tahoma, &amp;quot">6. math 模块相关的魔法方法</font><br>
+<span style="display:none">' Q0 d: Y/ S- }" t</span><br>
+<span style="display:none">) V: B5 |# E7 W( D6 d( h" k</span><font face="Tahoma, &amp;quot">为了方便大家日后查询，小甲鱼同样将 math 模块翻译了一份中文文档 -&gt; </font><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=viewthread&amp;tid=251&amp;highlight=math&amp;_dsign=92575d98" target="_blank">传送门</a><br>
+<span style="display:none">7 h( m' a, a8 w5 j0 [&amp; D) T# d" K</span><font class="jammer">2 y) }) y) E! H2 P$ S7 S</font><br>
+<font face="Tahoma, &amp;quot">math.trunc(x) -&gt; x.__trunc__()</font><br>
+<span style="display:none">* n+ e; |" w3 o1 z* h</span><font class="jammer">* |( n. K) s4 E( d+ f</font><br>
+<font face="Tahoma, &amp;quot">math.floor(x) -&gt; x.__floor__()</font><font class="jammer">7 r- F&nbsp;&nbsp;S% T&nbsp;&nbsp;q, s; F5 M2 h! u</font><br>
+<font class="jammer">3 Y6 l5 `- w) r$ G9 Y</font><br>
+<font face="Tahoma, &amp;quot">math.ceil(x) -&gt; x.__ceil__()</font><br>
+<span style="display:none">4 W' a9 }+ O5 V&nbsp;&nbsp;s9 e0 Z: m7 s$ ?</span><br>
+<span style="display:none">3 `+ }- T$ u/ X/ v: }6 l% N7 e% c&nbsp;&nbsp;i</span><font face="Tahoma, &amp;quot">math 模块里面还有一个 </font><font style="background-color:rgb(238, 238, 238)"><font face="Tahoma, &amp;quot">ulp()</font></font><font face="Tahoma, &amp;quot"> 函数，用于表示对应浮点数的最低有效位，所以：</font><font class="jammer">6 W2 M; q" W4 j3 u4 f+ Z</font><br>
+<font class="jammer"># F0 S" m% B! S1 h% B&amp; Y</font><br>
+<div class="blockcode"><div id="code_V95"><ol><li>&gt;&gt;&gt; import math<br>
+<span style="display:none">* b7 F" R&amp; Y0 E3 G&nbsp;&nbsp;t2 w&amp; F. n</span></li><li>&gt;&gt;&gt; 0.1 + 0.2 == 0.3 + math.ulp(0.3)<br>
+<span style="display:none">: j; s4 Z2 T- S3 l5 }8 J; c$ a</span></li><li>True</li></ol></div><em onclick="copycode($(&#39;code_V95&#39;));">复制代码</em></div><font class="jammer">: ]; j! @' p* K6 D+ q0 T</font><br>
+<font face="Tahoma, &amp;quot">7. 这个魔法方法我不讲，很多鱼油光看名字的话可能会误会！</font><br>
+<span style="display:none">6 k1 D# j( u4 O; T2 w3 O</span><font class="jammer">. h' [) y% W- q% _</font><br>
+<font face="Tahoma, &amp;quot">这个就是 </font><font style="background-color:rgb(238, 238, 238)"><font face="Tahoma, &amp;quot">__index__(self)</font></font><font face="Tahoma, &amp;quot"> 方法，</font><br>
+<span style="display:none">&nbsp;&nbsp;D' y" ~' ^! I3 P$ I2 O4 \" s</span><font class="jammer">, m9 t: d/ ]" l. B6 Q2 n: K</font><br>
+<font face="Tahoma, &amp;quot">有些鱼油可能觉得既然名字叫 “index”，那应该是跟索引相关，对吧？</font><br>
+<span style="display:none">&amp; y$ M1 W8 X" a3 g2 b" G$ `</span><font class="jammer">) w&nbsp;&nbsp;d9 K9 o9 L# `% C! v1 \</font><br>
+<font face="Tahoma, &amp;quot">来，咱们试一下：</font><font class="jammer">% _. C# R! w- G3 i" C( [% I</font><br>
+<br>
+<span style="display:none">! \9 v: x' ^: _, F3 w% ]+ C9 A# y</span><div class="blockcode"><div id="code_I7J"><ol><li>&gt;&gt;&gt; class C:<br>
+<span style="display:none">, _4 e3 Y# S5 ~2 R6 [2 j( V</span></li><li>...&nbsp; &nbsp;&nbsp;&nbsp;def __index__(self):<font class="jammer">0 U9 T% G" y( |( l</font><br>
+</li><li>...&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;print("被拦截了~")<font class="jammer">$ ]3 i* ?8 E) n+ ?: d* q</font><br>
+</li><li>...&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;return 3<font class="jammer">1 l" X! F# x6 k/ V2 d2 H</font><br>
+</li><li>...<br>
+<span style="display:none">( Z% ]. P0 o) N' |: M2 l</span></li><li>&gt;&gt;&gt; c = C()<br>
+<span style="display:none">9 h; o0 h7 s: O1 X0 g</span></li><li>&gt;&gt;&gt; c[2]<br>
+<span style="display:none">% D% J5 T1 _* \! \: l&nbsp;&nbsp;a; e: V2 v</span></li><li>Traceback (most recent call last):<br>
+<span style="display:none">/ r4 a% N1 l0 K+ n. h8 d: G</span></li><li>&nbsp;&nbsp;File "&lt;pyshell#5&gt;", line 1, in &lt;module&gt;<font class="jammer">! a7 g- x. r2 f3 O</font><br>
+</li><li>&nbsp; &nbsp; c[2]<font class="jammer">/ ~&nbsp;&nbsp;Y* ?" j1 T) q6 ], |</font><br>
+</li><li>TypeError: 'C' object is not subscriptable</li></ol></div><em onclick="copycode($(&#39;code_I7J&#39;));">复制代码</em></div><br>
+<span style="display:none">5 }+ W! W5 M% j' E7 E</span><font face="Tahoma, &amp;quot">并没有用，对吧？</font><br>
+<span style="display:none">4 V8 g. q: N4 E/ h&amp; e: G1 J</span><font class="jammer">7 A" V3 O, F5 h9 Y</font><br>
+<font face="Tahoma, &amp;quot">其实啊，当对象作为索引值或参数的时候，才会触发 </font><font style="background-color:rgb(238, 238, 238)"><font face="Tahoma, &amp;quot">__index__()</font></font><font face="Tahoma, &amp;quot"> 方法：</font><br>
+<span style="display:none">% Z# G8 I" l; d0 D* _. p, n</span><br>
+<span style="display:none">$ m8 \" `4 W/ L! B9 I0 J1 J&amp; x</span><div class="blockcode"><div id="code_DsH"><ol><li>&gt;&gt;&gt; s = "FishC"<font class="jammer">0 a. O/ B+ M3 V+ U" m</font><br>
+</li><li>&gt;&gt;&gt; s[c]<font class="jammer">. v% K, H! o3 S( H! T4 j, S</font><br>
+</li><li>被拦截了~<br>
+<span style="display:none">. {# m; f&nbsp;&nbsp;{7 v6 H$ Y3 R</span></li><li>'h'<br>
+<span style="display:none"># x3 J( D0 U- g6 D</span></li><li>&gt;&gt;&gt; bin(c)<br>
+<span style="display:none">3 f5 K; o4 A; S5 U/ e* _0 H</span></li><li>被拦截了~<font class="jammer">- `&amp; l2 J&amp; n- c# F9 |+ h. {. [, V% V</font><br>
+</li><li>'0b11'</li></ol></div><em onclick="copycode($(&#39;code_DsH&#39;));">复制代码</em></div><font class="jammer">$ s9 n# i" |! N3 |</font><br>
+<font face="Tahoma, &amp;quot">这个方法如果不讲，是很容易被误解为由对象的索引访问触发，其实这个方法是让对象做为索引值，被访问才触发，真的是离了个大谱就是……</font><font class="jammer">; U1 E8 J* ?. J$ Y</font><br>
+<br>
+<span style="display:none"># p1 }2 o- a8 Z/ S9 B7 @+ }/ m1 c</span><font face="Tahoma, &amp;quot">相当于说大家都在看戏，然后突然发现小丑竟然是我自己……</font><font class="jammer">! e/ _$ t8 G- ]- Z( J, j2 j</font><br>
+<br>
+<span style="display:none">8 f: L) F) j% H2 A</span>undefined<br>
+<span style="display:none">; C2 W&amp; h4 d5 Q' q! V</span><font class="jammer">; v: {/ t, \9 s</font><br>
+<br>
+<span style="display:none">, m9 R$ P4 o' a# O) D&nbsp;&nbsp;E* M$ c9 D</span><font face="Tahoma, &amp;quot">8. 本节思维导图</font><br>
+<span style="display:none">8 U7 G7 ^( \" O3 H</span><br>
+<span style="display:none">. K( Q+ E2 I# L; U* @5 M9 J</span><img id="aimg_r1k12" onclick="zoom(this, this.src, 0, 0, 0)" class="zoom" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/050848suogog1gr017gmv8.png.thumb.jpg" onmouseover="img_onmouseoverfunc(this)" onload="thumbImg(this)" border="0" alt="" width="567" height="800"><br>
+<span style="display:none">, N, z$ f' M&nbsp;&nbsp;K; k; ~/ ]</span></td></tr></tbody></table>
+
+</div>
+<div id="comment_165" class="cm">
+</div>
+
+<div id="post_rate_div_165"></div>
+</div>
+</div>
+
+</td></tr>
+<tr><td class="plc plm">
+<div id="p_btn" class="mtw mbm hm cl">
+</div>
+</td>
+</tr>
+<tr id="_postposition165"></tr>
+<tr>
+<td class="pls"></td>
+<td class="plc" style="overflow:visible;">
+<div class="po hin">
+<div class="pob cl">
+<em>
+<a class="fastre" href="https://forum.xueshixiaozhan.cn/forum.php?mod=post&amp;action=reply&amp;fid=13&amp;tid=161&amp;reppost=165&amp;extra=page%3D3&amp;page=1" onclick="showWindow(&#39;reply&#39;, this.href)">回复</a>
+</em>
+
+<p>
+<a href="javascript:;" onclick="showWindow(&#39;miscreport165&#39;, &#39;misc.php?mod=report&amp;rtype=post&amp;rid=165&amp;tid=161&amp;fid=13&#39;, &#39;get&#39;, -1);return false;">举报</a>
+</p>
+
+</div>
+</div>
+</td>
+</tr>
+<tr class="ad">
+<td class="pls">
+</td>
+<td class="plc">
+</td>
+</tr>
+</tbody></table>
+<script type="text/javascript" reload="1">
+aimgcount[165] = ['KDLw0','Rqc73','r1k12'];
+attachimggroup(165);
+attachimgshow(165);
+var aimgfid = 0;
+</script>
+</div><div id="postlistreply" class="pl"><div id="post_new" class="viewthread_table" style="display: none"></div></div>
+</div>
+
+
+<form method="post" autocomplete="off" name="modactions" id="modactions">
+<input type="hidden" name="formhash" value="78336b0a">
+<input type="hidden" name="optgroup">
+<input type="hidden" name="operation">
+<input type="hidden" name="listextra" value="page%3D3">
+<input type="hidden" name="page" value="1">
+</form>
+
+
+
+<div class="pgs mtm mbm cl">
+<span class="pgb y" id="visitedforumstmp" onmouseover="$(&#39;visitedforums&#39;).id = &#39;visitedforumstmp&#39;;this.id = &#39;visitedforums&#39;;showMenu({&#39;ctrlid&#39;:this.id,&#39;pos&#39;:&#39;21&#39;})"><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=13&amp;page=3">返回列表</a></span>
+<a id="newspecialtmp" onmouseover="$(&#39;newspecial&#39;).id = &#39;newspecialtmp&#39;;this.id = &#39;newspecial&#39;;showMenu({&#39;ctrlid&#39;:this.id})" onclick="showWindow(&#39;newthread&#39;, &#39;forum.php?mod=post&amp;action=newthread&amp;fid=13&#39;)" href="javascript:;" title="发新帖" class="pgsbtn showmenu">发新帖</a>
+<a id="post_replytmp" onclick="showWindow(&#39;reply&#39;, &#39;forum.php?mod=post&amp;action=reply&amp;fid=13&amp;tid=161&#39;)" href="javascript:;" title="回复" class="pgsbtn">回复</a>
+</div>
+
+<!--[diy=diyfastposttop]--><div id="diyfastposttop" class="area"></div><!--[/diy]-->
+<script type="text/javascript">
+var postminchars = parseInt('10');
+var postmaxchars = parseInt('10000');
+var postminsubjectchars = parseInt('1');
+var postmaxsubjectchars = parseInt('80');
+var disablepostctrl = parseInt('1');
+</script>
+
+<div id="f_pst" class="pl bm bmw">
+<form method="post" autocomplete="off" id="fastpostform" action="https://forum.xueshixiaozhan.cn/forum.php?mod=post&amp;action=reply&amp;fid=13&amp;tid=161&amp;extra=page%3D3&amp;replysubmit=yes&amp;infloat=yes&amp;handlekey=fastpost" onsubmit="return fastpostvalidate(this)">
+<table cellspacing="0" cellpadding="0">
+<tbody><tr>
+<td class="pls">
+<div class="avatar avtm"><img src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/noavatar.svg" class="user_avatar"></div></td>
+<td class="plc">
+
+<span id="fastpostreturn"></span>
+
+
+<div class="cl">
+<div id="fastsmiliesdiv" class="y"><div id="fastsmiliesdiv_data"><div id="fastsmilies"><table cellspacing="0" cellpadding="0"><tbody><tr></tr><tr><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:)&#39;)" id="fastpostsmilie_1_td"><img id="smilie_1" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/smile.gif" alt=":)"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:(&#39;)" id="fastpostsmilie_2_td"><img id="smilie_2" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/sad.gif" alt=":("></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:D&#39;)" id="fastpostsmilie_3_td"><img id="smilie_3" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/biggrin.gif" alt=":D"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:\&#39;(&#39;)" id="fastpostsmilie_4_td"><img id="smilie_4" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/cry.gif" alt=":&#39;("></td></tr><tr><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:@&#39;)" id="fastpostsmilie_5_td"><img id="smilie_5" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/huffy.gif" alt=":@"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:o&#39;)" id="fastpostsmilie_6_td"><img id="smilie_6" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/shocked.gif" alt=":o"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:P&#39;)" id="fastpostsmilie_7_td"><img id="smilie_7" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/tongue.gif" alt=":P"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:$&#39;)" id="fastpostsmilie_8_td"><img id="smilie_8" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/shy.gif" alt=":$"></td></tr><tr><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;;P&#39;)" id="fastpostsmilie_9_td"><img id="smilie_9" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/titter.gif" alt=";P"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:L&#39;)" id="fastpostsmilie_10_td"><img id="smilie_10" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/sweat.gif" alt=":L"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:Q&#39;)" id="fastpostsmilie_11_td"><img id="smilie_11" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/mad.gif" alt=":Q"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:lol&#39;)" id="fastpostsmilie_12_td"><img id="smilie_12" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/lol.gif" alt=":lol"></td></tr><tr><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:loveliness:&#39;)" id="fastpostsmilie_13_td"><img id="smilie_13" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/loveliness.gif" alt=":loveliness:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:funk:&#39;)" id="fastpostsmilie_14_td"><img id="smilie_14" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/funk.gif" alt=":funk:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:curse:&#39;)" id="fastpostsmilie_15_td"><img id="smilie_15" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/curse.gif" alt=":curse:"></td><td onmouseover="smilies_preview(&#39;fastpost&#39;, &#39;fastsmiliesdiv&#39;, this, 20)" onmouseout="$(&#39;smilies_preview&#39;).style.display = &#39;none&#39;" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;:dizzy:&#39;)" id="fastpostsmilie_16_td"><img id="smilie_16" width="20" height="20" src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/dizzy.gif" alt=":dizzy:"></td></tr></tbody></table></div></div></div><div class="hasfsl" id="fastposteditor">
+<div class="tedt mtn">
+<div class="bar">
+<span class="y">
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=post&amp;action=reply&amp;fid=13&amp;tid=161" onclick="return switchAdvanceMode(this.href)">高级模式</a>
+</span><script src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/seditor.js.下载" type="text/javascript"></script>
+<div class="fpd">
+<a href="javascript:;" title="文字加粗" class="fbld" onclick="seditor_insertunit(&#39;fastpost&#39;, &#39;[b]&#39;, &#39;[/b]&#39;);doane(event);">B</a>
+<a href="javascript:;" title="设置文字颜色" class="fclr" id="fastpostforecolor" onclick="showColorBox(this.id, 2, &#39;fastpost&#39;);doane(event);">Color</a>
+<a id="fastpostimg" href="javascript:;" title="图片" class="fmg" onclick="seditor_menu(&#39;fastpost&#39;, &#39;img&#39;);doane(event);">Image</a>
+<a id="fastposturl" href="javascript:;" title="添加链接" class="flnk" onclick="seditor_menu(&#39;fastpost&#39;, &#39;url&#39;);doane(event);">Link</a>
+<a id="fastpostquote" href="javascript:;" title="引用" class="fqt" onclick="seditor_menu(&#39;fastpost&#39;, &#39;quote&#39;);doane(event);">Quote</a>
+<a id="fastpostcode" href="javascript:;" title="代码" class="fcd" onclick="seditor_menu(&#39;fastpost&#39;, &#39;code&#39;);doane(event);">Code</a>
+<a href="javascript:;" class="fsml" id="fastpostsml" onclick="showMenu({&#39;ctrlid&#39;:this.id,&#39;evt&#39;:&#39;click&#39;,&#39;layer&#39;:2});return false;">Smilies</a>
+<script type="text/javascript" reload="1">smilies_show('fastpostsmiliesdiv', 8, 'fastpost');</script>
+</div></div>
+<div class="area">
+<textarea rows="6" cols="80" name="message" id="fastpostmessage" onkeydown="seditor_ctlent(event, &#39;fastpostvalidate($(\&#39;fastpostform\&#39;))&#39;);" class="pt"></textarea>
+</div>
+</div>
+</div>
+</div>
+<div id="seccheck_fastpost">
+</div>
+
+
+<input type="hidden" name="formhash" value="78336b0a">
+<input type="hidden" name="usesig" value="">
+<input type="hidden" name="subject" value="  ">
+<p class="ptm pnpost">
+<a href="https://forum.xueshixiaozhan.cn/home.php?mod=spacecp&amp;ac=credit&amp;op=rule&amp;fid=13" class="y" target="_blank">本版积分规则</a>
+<button type="submit" onmouseover="checkpostrule(&#39;seccheck_fastpost&#39;, &#39;ac=reply&#39;);this.onmouseover=null" name="replysubmit" id="fastpostsubmit" class="pn pnc vm" value="replysubmit"><strong>发表回复</strong></button>
+<label for="fastpostrefresh"><input id="fastpostrefresh" type="checkbox" class="pc">回帖后跳转到最后一页</label>
+<script type="text/javascript">if(getcookie('fastpostrefresh') == 1) {$('fastpostrefresh').checked=true;}</script>
+</p>
+</td>
+</tr>
+</tbody></table>
+</form>
+</div>
+
+<div id="visitedforums_menu" class="p_pop blk cl" style="display: none;">
+<table cellspacing="0" cellpadding="0">
+<tbody><tr>
+<td id="v_forums">
+<h3 class="mbn pbn bbda xg1">浏览过的版块</h3>
+<ul class="xl xl1">
+<li><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=2">Python</a></li><li><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=12">课后作业</a></li></ul>
+</td>
+</tr>
+</tbody></table>
+</div>
+<script type="text/javascript">document.onkeyup = function(e){keyPageScroll(e, 0, 0, 'forum.php?mod=viewthread&tid=161&amp;extra=page%3D3', 1);}</script>
+</div>
+
+<div class="wp mtn">
+<!--[diy=diy3]--><div id="diy3" class="area"></div><!--[/diy]-->
+</div>
+
+<script type="text/javascript">
+function succeedhandle_followmod(url, msg, values) {
+var fObj = $('followmod_'+values['fuid']);
+if(values['type'] == 'add') {
+fObj.innerHTML = '不收听';
+fObj.href = 'home.php?mod=spacecp&ac=follow&op=del&fuid='+values['fuid'];
+} else if(values['type'] == 'del') {
+fObj.innerHTML = '收听TA';
+fObj.href = 'home.php?mod=spacecp&ac=follow&op=add&hash=78336b0a&fuid='+values['fuid'];
+}
+}
+fixed_avatar([165], 1);
+</script>	</div>
+<div id="ft" class="wp cl">
+<div id="flk" class="y">
+<p>
+<a href="https://wpa.qq.com/msgrd?v=3&amp;uin=1905974111&amp;site=%E5%AD%A6%E5%A3%AB%E5%B0%8F%E7%AB%99&amp;menu=yes&amp;from=discuz" target="_blank" title="QQ"><img src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/site_qq.jpg" alt="QQ"></a><span class="pipe">|</span><a href="https://wj.xuewuzhijing.top/picture/%E5%AD%A6%E5%A3%AB%E5%B0%8F%E7%AB%99%E5%BE%AE%E4%BF%A1%E4%BA%8C%E7%BB%B4%E7%A0%81.pic.jpg" title="扫码添加客服微信" target="_blank">联系客服</a><span class="pipe">|</span><a href="https://forum.xueshixiaozhan.cn/forum.php?showmobile=yes">手机版</a><span class="pipe">|</span><strong><a href="https://xueshixiaozhan.cn/" target="_blank">学士小站</a></strong>
+</p>
+<p class="xs0">
+GMT+8, 2024-1-21 21:21<span id="debuginfo">
+, Processed in 0.101474 second(s), 23 queries
+.
+</span>
+</p>
+</div>
+<div id="frt">
+<p>Powered by <strong><a href="https://xueshixiaozhan.cn/" target="_blank">学士小站</a></strong></p><strong>
+<!--<p class="xs0">&copy; 2001-2023 <a href="https://code.dismall.com/" target="_blank">Discuz! Team</a>.</p>-->
+</strong></div></div><strong>
+<script src="./第067讲：类和对象（X） - 笔记（知识点备忘） - 学士小站 - Powered by 学士小站_files/home.php" type="text/javascript"></script>
+
+<div id="scrolltop" style="left: auto; right: 0px; visibility: visible;">
+<span><a href="https://forum.xueshixiaozhan.cn/forum.php?mod=post&amp;action=reply&amp;fid=13&amp;tid=161&amp;extra=page%3D3&amp;page=1" onclick="showWindow(&#39;reply&#39;, this.href)" class="replyfast" title="快速回复"><b>快速回复</b></a></span>
+<span hidefocus="true"><a title="返回顶部" onclick="window.scrollTo(&#39;0&#39;,&#39;0&#39;)" class="scrolltopa"><b>返回顶部</b></a></span>
+<span>
+<a href="https://forum.xueshixiaozhan.cn/forum.php?mod=forumdisplay&amp;fid=13" hidefocus="true" class="returnlist" title="返回列表"><b>返回列表</b></a>
+</span>
+</div>
+<script type="text/javascript">_attachEvent(window, 'scroll', function () { showTopLink(); });checkBlind();</script>
+
+
+</strong></body><div id="qbTrans-pageTrans-dialog" style="display: none;"><span class="qbTrans-pageTrans-dialog-success" style="display: none;"></span> <span class="qbTrans-pageTrans-dialog-guide" style="display: none;"></span> <span class="qbTrans-pageTrans-dialog-text">是否将当前网页翻译成中文</span> <div id="qbTrans-pageTrans-dialog-btn" class="qbTrans-pageTrans-dialog-btn">网页翻译</div> <div class="qbTrans-pageTrans-dialog-btn-empty">中中对照</div> <!----> <!----> <div class="qbTrans-pageTrans-dialog-close"><span class="qbTrans-pageTrans-dialog-close-text">关闭</span></div></div></html>

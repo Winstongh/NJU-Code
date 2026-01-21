@@ -1,0 +1,362 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Project",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "BrainDuck::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-BrainDuck-Debug-19d7cd1147c0c1ec2e5f.json",
+					"name" : "BrainDuck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Calculator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Calculator-Debug-d447086756377a9a6e54.json",
+					"name" : "Calculator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DivideAndConquer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DivideAndConquer-Debug-4eedd1720848345ac110.json",
+					"name" : "DivideAndConquer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "MonotonicStack::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MonotonicStack-Debug-83e3ef4942709c40513c.json",
+					"name" : "MonotonicStack",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Naive::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Naive-Debug-486a980e3108854dc4e2.json",
+					"name" : "Naive",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "apple::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-apple-Debug-9be5620a458efb92ac70.json",
+					"name" : "apple",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arrangement::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arrangement-Debug-d529a9184318798b4166.json",
+					"name" : "arrangement",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "array::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-array-Debug-cf5155d692a1d0ae3c57.json",
+					"name" : "array",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "board::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-board-Debug-7846fe59072f3037330e.json",
+					"name" : "board",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "cincoutt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cincoutt-Debug-abf61273d848931aac88.json",
+					"name" : "cincoutt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "comp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-comp-Debug-cedea0555a2237e26199.json",
+					"name" : "comp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "djc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-djc-Debug-d87cdb6aeb9acb05d259.json",
+					"name" : "djc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fibnacci::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fibnacci-Debug-34af69ab4da4812d6b2b.json",
+					"name" : "fibnacci",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fraction::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fraction-Debug-fe0e4cf9a6ede0d5e043.json",
+					"name" : "fraction",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "haxi::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-haxi-Debug-8021200ebf859a6cb5cb.json",
+					"name" : "haxi",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "list::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-list-Debug-5504d2cd2ae00b54c448.json",
+					"name" : "list",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "map::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-map-Debug-035738134657c0ad33cd.json",
+					"name" : "map",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "matrix::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-matrix-Debug-aa7a22b590a35c70f9e6.json",
+					"name" : "matrix",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "monkey::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-monkey-Debug-6ef951885fd4e039e9ae.json",
+					"name" : "monkey",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mylist::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mylist-Debug-5f1520b6f60e18cacfc6.json",
+					"name" : "mylist",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "myqueue::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-myqueue-Debug-46de11c1bb622f5c5069.json",
+					"name" : "myqueue",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mystack::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mystack-Debug-14a9ee0f2ac1f0c5f71e.json",
+					"name" : "mystack",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nature::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nature-Debug-0bcf30030b2a38bb8713.json",
+					"name" : "nature",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "operator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-operator-Debug-7d916be7b465e1710e31.json",
+					"name" : "operator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "painter::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-painter-Debug-a5839630dad83396fdb2.json",
+					"name" : "painter",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "plant::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-plant-Debug-e9972ab58c0187fb1452.json",
+					"name" : "plant",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "poland::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-poland-Debug-c22cfa92cdca18fac30b.json",
+					"name" : "poland",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "string::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-string-Debug-3f6a33543ac30afc5af7.json",
+					"name" : "string",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "struct::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-struct-Debug-4ca65bd6e610d01bdd26.json",
+					"name" : "struct",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "timeparser::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-timeparser-Debug-a28d636f2543882d8c89.json",
+					"name" : "timeparser",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "train::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-train-Debug-874ccfb1ffc49fddbd0d.json",
+					"name" : "train",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tree::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tree-Debug-9b45edcb5638998257c3.json",
+					"name" : "tree",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "try::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-try-Debug-42a6078955a283b05946.json",
+					"name" : "try",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vector::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vector-Debug-b0618f903e3b9a36d0b5.json",
+					"name" : "vector",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vector2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vector2-Debug-28100201d54b45a2c8de.json",
+					"name" : "vector2",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/my cpp project/cmake-build-debug",
+		"source" : "D:/my cpp project"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

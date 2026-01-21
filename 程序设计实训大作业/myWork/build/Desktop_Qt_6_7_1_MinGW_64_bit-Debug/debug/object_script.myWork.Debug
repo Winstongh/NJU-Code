@@ -1,0 +1,12 @@
+debug/enemy.o
+debug/lannistersoldier.o
+debug/main.o
+debug/mainwindow.o
+debug/nightking.o
+debug/obstacle.o
+debug/player.o
+debug/vesalion.o
+debug/qrc_res.o
+debug/moc_mainwindow.o
+debug/moc_obstacle.o
+debug/moc_player.o

@@ -1,0 +1,12 @@
+release/enemy.o
+release/lannistersoldier.o
+release/main.o
+release/mainwindow.o
+release/nightking.o
+release/obstacle.o
+release/player.o
+release/vesalion.o
+release/qrc_res.o
+release/moc_mainwindow.o
+release/moc_obstacle.o
+release/moc_player.o

@@ -1,0 +1,5 @@
+add_executable(painter painter.cpp)
+add_executable(fraction fraction.cpp)
+add_executable(monkey monkey.cpp)
+add_executable(painter painter.cpp)
+add_executable(train train.cpp)

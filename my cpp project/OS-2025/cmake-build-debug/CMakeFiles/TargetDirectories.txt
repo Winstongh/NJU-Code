@@ -1,0 +1,4 @@
+D:/my cpp project/OS-2025/cmake-build-debug/CMakeFiles/OS-2.1.dir
+D:/my cpp project/OS-2025/cmake-build-debug/CMakeFiles/pl.dir
+D:/my cpp project/OS-2025/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/my cpp project/OS-2025/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,92 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Project",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "T1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-T1-Debug-f12c0cdb49cff6a93d3a.json",
+					"name" : "T1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "T2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-T2-Debug-c9b41543b03b496540f7.json",
+					"name" : "T2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "T3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-T3-Debug-471d11eafe3f70d306ee.json",
+					"name" : "T3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "T4::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-T4-Debug-e46aab9a922bf833af86.json",
+					"name" : "T4",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "T5::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-T5-Debug-4212cd1b8c7f7d302614.json",
+					"name" : "T5",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/my cpp project/Programming Design Practice/Programming-Design-Practice3/cmake-build-debug",
+		"source" : "D:/my cpp project/Programming Design Practice/Programming-Design-Practice3"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

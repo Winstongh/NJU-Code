@@ -1,0 +1,3 @@
+D:/my cpp project/MarsCode/cmake-build-debug/CMakeFiles/T1.dir
+D:/my cpp project/MarsCode/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/my cpp project/MarsCode/cmake-build-debug/CMakeFiles/rebuild_cache.dir

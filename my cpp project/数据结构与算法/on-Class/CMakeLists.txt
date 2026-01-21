@@ -1,0 +1,1 @@
+add_executable(work1 work1.cpp)

@@ -1,0 +1,31 @@
+add_executable(cincoutt cincout.cpp)
+add_executable(mystack mystack.cpp)
+add_executable(myqueue myqueue.cpp)
+add_executable(mylist mylist.cpp)
+add_executable(timeparser timeparser.cpp)
+add_executable(operator operator.cpp)
+add_executable(MonotonicStack MonotonicStack.cpp)
+add_executable(matrix matrix.cpp)
+add_executable(plant plant.cpp)
+add_executable(try try.cpp)
+add_executable(string string.cpp)
+add_executable(vector vector.cpp)
+add_executable(list list.cpp)
+add_executable(map map.cpp)
+add_executable(djc djc.cpp)
+add_executable(Calculator Calculator.cpp)
+add_executable(vector2 vector2.cpp)
+add_executable(array array.cpp
+        "../Programming Design Practice/Programming-Design-Practice3/T1.cpp"
+        "../Programming Design Practice/Programming-Design-Practice3/T2.cpp"
+        "../Programming Design Practice/Programming-Design-Practice3/T3.cpp"
+        "../Programming Design Practice/Programming-Design-Practice3/T4.cpp"
+        "../Programming Design Practice/Programming-Design-Practice3/T5.cpp")
+add_executable(comp comp.cpp)
+add_executable(fibnacci fibnacci.cpp)
+add_executable(Naive Naive.cpp)
+add_executable(haxi haxi.cpp)
+add_executable(BrainDuck BrainDuck.cpp)
+add_executable(DivideAndConquer DivideAndConquer.cpp)
+add_executable(struct struct.cpp)
+add_executable(iostream iostream.cpp)

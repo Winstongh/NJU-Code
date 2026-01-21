@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ML4360-3DVision" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Machine Learning/lab/LibFewShot" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/numerical_analysis_2025" vcs="Git" />
+  </component>
+</project>

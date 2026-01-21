@@ -1,0 +1,6 @@
+D:/my cpp project/Programming Design Practice1/cmake-build-debug/CMakeFiles/painter.dir
+D:/my cpp project/Programming Design Practice1/cmake-build-debug/CMakeFiles/fraction.dir
+D:/my cpp project/Programming Design Practice1/cmake-build-debug/CMakeFiles/monkey.dir
+D:/my cpp project/Programming Design Practice1/cmake-build-debug/CMakeFiles/train.dir
+D:/my cpp project/Programming Design Practice1/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/my cpp project/Programming Design Practice1/cmake-build-debug/CMakeFiles/rebuild_cache.dir

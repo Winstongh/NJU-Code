@@ -1,0 +1,5 @@
+add_executable(apple apple.cpp)
+add_executable(board board.cpp)
+add_executable(poland poland.cpp)
+add_executable(tree tree.cpp)
+add_executable(arrangement arrangement.cpp)
